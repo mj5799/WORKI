@@ -1,0 +1,1081 @@
+
+/* ===================================== */
+/* CONFIGURACION GENERAL */
+/* ===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: #ffffff;
+    color: #07134f;
+    overflow-x: hidden;
+}
+
+:root {
+    --azul: #0860ed;
+    --azul-oscuro: #07134f;
+    --amarillo: #ffb900;
+    --blanco: #ffffff;
+    --gris: #e9edfa;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* ===================================== */
+/* ENCABEZADO */
+/* ===================================== */
+
+.encabezado {
+    width: 100%;
+    padding: 20px 4%;
+    background-color: var(--blanco);
+}
+
+.contenedor-header {
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    width: 200px;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 100%;
+    height: auto;
+}
+
+.navegacion {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navegacion a {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--azul-oscuro);
+    padding: 10px 0;
+    transition: 0.3s;
+}
+
+.navegacion a:hover {
+    color: var(--azul);
+}
+
+.navegacion .activo {
+    color: var(--azul);
+    border-bottom: 2px solid var(--azul);
+}
+
+.botones-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn-iniciar {
+    padding: 10px 20px;
+    border: 1.5px solid var(--azul);
+    border-radius: 30px;
+    color: var(--azul);
+    font-size: 13px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.btn-iniciar:hover {
+    background-color: var(--azul);
+    color: var(--blanco);
+}
+
+.btn-registrarse {
+    padding: 11px 22px;
+    border-radius: 30px;
+    background-color: var(--azul);
+    color: var(--blanco);
+    font-size: 13px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.btn-registrarse:hover {
+    background-color: #0048c8;
+}
+
+
+/* ===================================== */
+/* SECCION PRINCIPAL */
+/* ===================================== */
+
+.hero {
+    position: relative;
+    width: 100%;
+    min-height: 530px;
+    padding: 55px 5% 30px;
+    display: flex;
+    align-items: flex-start;
+}
+
+/* CONTENEDOR DEL TEXTO */
+
+.contenido-hero {
+    position: relative;
+    z-index: 2;
+    width: 60%;
+}
+
+/* TEXTO PRINCIPAL */
+
+.texto-hero {
+    width: 60%;
+    position: relative;
+    z-index: 3;
+}
+
+/* TITULO */
+
+.texto-hero h1 {
+    position: relative;
+    color: var(--azul-oscuro);
+    font-size: 70px;
+    font-weight: 900;
+    line-height: 1.08;
+    letter-spacing: -1.5px;
+    white-space: nowrap;
+}
+
+/* PALABRA FUTURO */
+
+.texto-hero h1 span {
+    color: var(--azul);
+    font-size: 1.25em;
+}
+
+/* PARRAFO DEBAJO DEL TITULO */
+
+.texto-hero p {
+    position: relative;
+    top: -60px;
+    margin-top: 15px;
+    color: var(--azul-oscuro);
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.5;
+    z-index: 10;
+}
+
+
+
+/* VIÑETA AMARILLA DE APRENDE */
+
+.vineta-aprende {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    display: inline-block;
+    position: absolute;
+    top: -20px;
+    margin-left: 5px;
+}
+.vineta-2 {
+    width: 255px;
+    height: 45px;
+    object-fit: contain;
+    display: inline-block;
+    position: relative;
+    top: -40px;
+    margin-left: -22px;
+}
+
+/* ===================================== */
+/* IMAGEN PRINCIPAL - MASCOTA WORKI */
+/* ===================================== */
+
+
+.imagen-hero {
+    top: 220px;
+    width: 100%;
+    height: 400px;
+    right: 0;
+}
+
+
+.imagen-hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center bottom;
+}
+
+
+
+/* ===================================== */
+/* BUSCADOR */
+/* ===================================== */
+
+.buscador {
+    position: absolute;
+    z-index: 5;
+    left: 4%;
+    bottom: 15px;
+    width: 56%;
+    min-height: 70px;
+    padding: 8px 10px 8px 22px;
+    display: flex;
+    align-items: center;
+    background-color: var(--blanco);
+    border: 1px solid #e2e8fa;
+    border-radius: 50px;
+    box-shadow: 0 8px 25px rgba(0, 45, 150, 0.08);
+}
+
+.campo-busqueda {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.campo-busqueda input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    color: var(--azul-oscuro);
+    font-family: inherit;
+    font-size: 13px;
+    background: transparent;
+}
+
+.campo-busqueda input::placeholder {
+    color: #566080;
+}
+
+.separador-buscador {
+    width: 1px;
+    height: 30px;
+    margin: 0 18px;
+    background-color: #aeb8d4;
+}
+
+.btn-buscar {
+    border: none;
+    border-radius: 40px;
+    padding: 15px 30px;
+    background-color: var(--azul);
+    color: var(--blanco);
+    font-size: 16px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    transition: 0.3s;
+}
+
+.btn-buscar:hover {
+    background-color: #0048c8;
+}
+
+.btn-buscar span {
+    font-size: 26px;
+    line-height: 15px;
+}
+
+
+/* ===================================== */
+/* CARACTERISTICAS */
+/* ===================================== */
+
+.caracteristicas {
+    width: 85%;
+    max-width: 1000px;
+    margin: 30px auto 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.caracteristica {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    flex: 1;
+}
+
+.icono-caracteristica {
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+}
+
+.icono-caracteristica img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.caracteristica p {
+    color: var(--azul-oscuro);
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.linea-caracteristicas {
+    width: 1px;
+    height: 60px;
+    background-color: #cbd2e8;
+}
+
+
+/* ===================================== */
+/* SECCION DE EMPLEOS */
+/* ===================================== */
+
+.empleos {
+    position: relative;
+    width: 100%;
+    padding: 40px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.texto-empleos {
+    width: 42%;
+    z-index: 2;
+}
+
+.texto-empleos h2 {
+    color: var(--azul-oscuro);
+    font-size: clamp(35px, 4.5vw, 45px);
+    font-weight: 900;
+    line-height: 1.05;
+    letter-spacing: -1px;
+}
+
+.texto-empleos h2 span {
+    color: var(--azul);
+}
+
+.texto-empleos p {
+    margin-top: 25px;
+    color: var(--azul-oscuro);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.btn-ver-empleos {
+    margin-top: 22px;
+    padding: 10px 25px;
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    border: 1.5px solid var(--azul);
+    border-radius: 40px;
+    color: var(--azul);
+    font-size: 15px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.btn-ver-empleos:hover {
+    background-color: var(--azul);
+    color: var(--blanco);
+}
+
+.btn-ver-empleos span {
+    font-size: 25px;
+    line-height: 15px;
+}
+
+
+/* ===================================== */
+/* TARJETAS DE CATEGORIAS */
+/* ===================================== */
+
+.categorias-empleos {
+    width: 58%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    position: relative;
+}
+
+.categorias-empleos::before {
+    content: "";
+    position: absolute;
+    width: 110%;
+    height: 120%;
+    top: -10%;
+    left: -5%;
+    background-color: #e9efff;
+    border-radius: 45% 35% 40% 30%;
+    z-index: -1;
+    transform: rotate(-4deg);
+}
+
+.tarjeta-empleo {
+    min-height: 90px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: var(--blanco);
+    border: 1px solid #e5eafa;
+    border-radius: 20px;
+    box-shadow: 0 7px 20px rgba(0, 45, 150, 0.08);
+    transition: 0.3s;
+}
+
+.tarjeta-empleo:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 45, 150, 0.13);
+}
+
+.tarjeta-empleo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.info-empleo {
+    flex: 1;
+    min-width: 0;
+}
+
+.info-empleo h3 {
+    color: var(--azul-oscuro);
+    font-size: 15px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.info-empleo p {
+    margin-top: 3px;
+    color: #566080;
+    font-size: 13px;
+}
+
+.flecha {
+    color: var(--azul);
+    font-size: 30px;
+    font-weight: 700;
+}
+
+
+/* ===================================== */
+/* BANNER PARA EMPRESAS */
+/* ===================================== */
+
+.banner-empresas {
+    width: 93%;
+    max-width: 1400px;
+    min-height: 130px;
+    margin: 45px auto 35px;
+    padding: 20px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background: linear-gradient(110deg, #2870f7, #0050e9);
+    border-radius: 30px;
+    overflow: hidden;
+    color: var(--blanco);
+}
+
+.imagen-banner {
+    width: 180px;
+    flex-shrink: 0;
+}
+
+.imagen-banner img {
+    width: 100%;
+    height: 110px;
+    object-fit: contain;
+}
+
+.texto-banner {
+    flex: 1;
+}
+
+.texto-banner h2 {
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.texto-banner p {
+    margin-top: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.btn-publicar {
+    padding: 13px 23px;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background-color: var(--blanco);
+    color: var(--azul);
+    border-radius: 40px;
+    font-size: 14px;
+    font-weight: 900;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.btn-publicar:hover {
+    background-color: var(--amarillo);
+    color: var(--azul-oscuro);
+}
+
+.btn-publicar span {
+    font-size: 25px;
+    line-height: 15px;
+}
+
+
+/* ===================================== */
+/* TESTIMONIOS */
+/* ===================================== */
+
+.testimonios {
+    width: 100%;
+    padding: 20px 5% 35px;
+    text-align: center;
+}
+
+.testimonios h2 {
+    color: var(--azul-oscuro);
+    font-size: 27px;
+    font-weight: 900;
+}
+
+.testimonios h2 span {
+    color: var(--azul);
+}
+
+.contenedor-testimonios {
+    max-width: 800px;
+    margin: 20px auto 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+}
+
+.tarjeta-testimonio {
+    width: 100%;
+    max-width: 550px;
+    min-height: 105px;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background-color: var(--blanco);
+    border: 1px solid #e5eafa;
+    border-radius: 22px;
+    box-shadow: 0 7px 20px rgba(0, 45, 150, 0.08);
+    text-align: left;
+}
+
+.foto-testimonio {
+    width: 65px;
+    height: 65px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.foto-testimonio img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.contenido-testimonio p {
+    color: var(--azul-oscuro);
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.contenido-testimonio span {
+    display: block;
+    margin-top: 6px;
+    color: #46547c;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.flecha-testimonio {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    border: 1px solid #e2e8fa;
+    border-radius: 50%;
+    background-color: var(--blanco);
+    color: var(--azul-oscuro);
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 45, 150, 0.05);
+    transition: 0.3s;
+}
+
+.flecha-testimonio:hover {
+    background-color: var(--azul);
+    color: var(--blanco);
+}
+
+.indicadores {
+    margin-top: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+}
+
+.indicador {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: #d9e0f5;
+}
+
+.indicador.activo {
+    background-color: var(--azul);
+}
+
+
+/* ===================================== */
+/* PIE DE PAGINA */
+/* ===================================== */
+
+.footer {
+    position: relative;
+    width: 100%;
+    min-height: 190px;
+    padding: 45px 4% 60px;
+    background-color: #edf2ff;
+    border-radius: 50% 50% 0 0 / 8% 8% 0 0;
+    overflow: hidden;
+}
+
+.contenido-footer {
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo-footer {
+    width: 230px;
+    flex-shrink: 0;
+}
+
+.logo-footer img {
+    width: 190px;
+    height: auto;
+}
+
+.logo-footer p {
+    margin-top: 7px;
+    color: var(--azul-oscuro);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.navegacion-footer {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.navegacion-footer a {
+    color: var(--azul-oscuro);
+    font-size: 14px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.navegacion-footer a:hover {
+    color: var(--azul);
+}
+
+.redes-sociales {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.redes-sociales a {
+    width: 38px;
+    height: 38px;
+    border: 1.5px solid #aebee5;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.redes-sociales a:hover {
+    background-color: var(--azul);
+    border-color: var(--azul);
+}
+
+.redes-sociales img {
+    width: 19px;
+    height: 19px;
+    object-fit: contain;
+}
+
+
+/* ===================================== */
+/* RESPONSIVE - TABLET */
+/* ===================================== */
+
+@media (max-width: 900px) {
+
+    .contenedor-header {
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        width: 160px;
+    }
+
+    .navegacion {
+        gap: 15px;
+    }
+
+    .navegacion a {
+        font-size: 12px;
+    }
+
+    .botones-header {
+        gap: 7px;
+    }
+
+    .btn-iniciar {
+        padding: 9px 13px;
+        font-size: 11px;
+    }
+
+    .btn-registrarse {
+        padding: 10px 14px;
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 380px;
+    }
+
+    .imagen-hero {
+        width: 50%;
+        height: 350px;
+    }
+
+    .buscador {
+        width: 65%;
+    }
+
+    .empleos {
+        padding: 40px 5%;
+        gap: 25px;
+    }
+
+    .tarjeta-empleo {
+        padding: 12px;
+        gap: 8px;
+    }
+
+    .tarjeta-empleo img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .info-empleo h3 {
+        font-size: 12px;
+    }
+
+    .info-empleo p {
+        font-size: 11px;
+    }
+
+    .contenido-footer {
+        flex-wrap: wrap;
+    }
+
+}
+
+
+/* ===================================== */
+/* RESPONSIVE - CELULARES */
+/* ===================================== */
+
+@media (max-width: 600px) {
+
+    .encabezado {
+        padding: 15px 5%;
+    }
+
+    .contenedor-header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .logo {
+        width: 150px;
+    }
+
+    .navegacion {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .navegacion a {
+        font-size: 12px;
+    }
+
+    .botones-header {
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 620px;
+        padding: 35px 6%;
+        flex-direction: column;
+    }
+
+    .contenido-hero {
+        width: 100%;
+    }
+
+    .texto-hero h1 {
+        font-size: 40px;
+    }
+
+    .texto-hero p {
+        font-size: 14px;
+    }
+
+    .imagen-hero {
+        top: 220px;
+        width: 100%;
+        height: 300px;
+    }
+
+    .buscador {
+        left: 5%;
+        bottom: 10px;
+        width: 90%;
+        padding: 10px;
+        flex-wrap: wrap;
+        border-radius: 20px;
+        gap: 12px;
+    }
+
+    .campo-busqueda {
+        width: 100%;
+        flex: auto;
+        padding: 5px;
+    }
+
+    .separador-buscador {
+        display: none;
+    }
+
+    .btn-buscar {
+        width: 100%;
+        justify-content: center;
+        padding: 12px;
+    }
+
+    .caracteristicas {
+        width: 90%;
+        margin: 30px auto 50px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .caracteristica {
+        justify-content: flex-start;
+    }
+
+    .linea-caracteristicas {
+        width: 100%;
+        height: 1px;
+    }
+
+    .empleos {
+        padding: 30px 7%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .texto-empleos {
+        width: 100%;
+    }
+
+    .texto-empleos h2 {
+        font-size: 37px;
+    }
+
+    .texto-empleos p {
+        font-size: 14px;
+    }
+
+    .categorias-empleos {
+        width: 100%;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .tarjeta-empleo {
+        min-height: 80px;
+    }
+
+    .info-empleo h3 {
+        font-size: 14px;
+    }
+
+    .info-empleo p {
+        font-size: 12px;
+    }
+
+    .banner-empresas {
+        width: 90%;
+        padding: 25px;
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .imagen-banner {
+        width: 100px;
+    }
+
+    .texto-banner h2 {
+        font-size: 21px;
+    }
+
+    .texto-banner p {
+        font-size: 13px;
+    }
+
+    .texto-banner p br {
+        display: none;
+    }
+
+    .testimonios {
+        padding: 30px 5%;
+    }
+
+    .testimonios h2 {
+        font-size: 22px;
+    }
+
+    .contenedor-testimonios {
+        gap: 8px;
+    }
+
+    .tarjeta-testimonio {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .foto-testimonio {
+        width: 45px;
+        height: 45px;
+    }
+
+    .contenido-testimonio p {
+        font-size: 11px;
+    }
+
+    .contenido-testimonio p br {
+        display: none;
+    }
+
+    .contenido-testimonio span {
+        font-size: 10px;
+    }
+
+    .flecha-testimonio {
+        width: 30px;
+        height: 30px;
+        font-size: 20px;
+    }
+
+    .footer {
+        padding: 40px 5%;
+        border-radius: 30% 30% 0 0 / 4% 4% 0 0;
+    }
+
+    .contenido-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .logo-footer {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .navegacion-footer {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .navegacion-footer a {
+        font-size: 12px;
+    }
+
+}
