@@ -51,8 +51,8 @@ img {
 .encabezado,
 main {
     width: calc(100% - 80px);
-    margin-left: 40px;
-    margin-right: 40px;
+    margin-left: 140px;
+    margin-right: 140px;
 }
 
 .contenedor-header {
