@@ -1055,12 +1055,12 @@ img {
 
 .footer {
     width: 100%;
-    margin-left: -300px;
-    margin-right: -300px;
-    padding-left: 30px;
-    padding-right: 30px;
+    max-width: none;
+    margin: 0;
+    margin-left: 0;
+    background-color: #edf1ff;
+    box-sizing: border-box;
 }
-
     .contenido-footer {
         flex-direction: column;
         text-align: center;
