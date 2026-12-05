@@ -1054,13 +1054,10 @@ img {
     }
 
 .footer {
-    width: 100%;
-    max-width: none;
-    margin: 0;
-    margin-left: 0;
-    background-color: #edf1ff;
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
     box-sizing: border-box;
-}
+
     .contenido-footer {
         flex-direction: column;
         text-align: center;
