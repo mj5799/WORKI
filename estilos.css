@@ -48,10 +48,11 @@ img {
 /* ENCABEZADO */
 /* ===================================== */
 
-.encabezado {
-    width: 100%;
-    padding: 20px 4%;
-    background-color: var(--blanco);
+.encabezado,
+main {
+    width: calc(100% - 80px);
+    margin-left: 400px;
+    margin-right: 400px;
 }
 
 .contenedor-header {
