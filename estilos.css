@@ -1053,10 +1053,13 @@ img {
         font-size: 20px;
     }
 
-    .footer {
-        padding: 40px 5%;
-        border-radius: 30% 30% 0 0 / 4% 4% 0 0;
-    }
+.footer {
+    width: 100%;
+    margin-left: -30px;
+    margin-right: -30px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
 
     .contenido-footer {
         flex-direction: column;
