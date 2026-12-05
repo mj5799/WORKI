@@ -18,6 +18,8 @@ body {
     background-color: #ffffff;
     color: #07134f;
     overflow-x: hidden;
+    padding-left: 70px;
+    padding-right: 70px;
 }
 
 :root {
